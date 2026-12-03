@@ -29756,6 +29756,221 @@
     "https://www.math.md/files/basm/y2013-n2-3/y2013-n2-3-(pp37-46).pdf.pdf"
    ],
    "note": "The statement is faithful to Arhangel'skii, 'Selected old open problems in general topology' (2013), Problem 17: 'Is it true that every nonempty monolithic compact space is first-countable at some point?' (no homogeneity assumption, unlike Problems 15-16), with monolithic as nw(Y) <= d(Y) for every subspace Y. The ZFC disproof takes the downward-closed chains of the tree of sequences alpha+1 -> omega_1 (alpha < omega_1) as a closed subspace of a Cantor cube: every chain has omega_1 one-step extensions or uncountable cofinality, so no point has countable character, while closures of sets of size kappa embed in 2^kappa. The known positive case needs countable tightness, which this compactum lacks; no earlier answer was found."
+  },
+  "mo-13933": {
+   "date": "2026-12-02",
+   "pr": 68214,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/13933",
+    "https://arxiv.org/abs/1109.1089",
+    "https://arxiv.org/abs/2603.18434"
+   ],
+   "note": "Both of Montgomery's questions (bodies released from rest: the weighted moment of inertia decreases until the first syzygy; for equal masses a scalene triangle stays scalene) are stated faithfully, with Newton's equations, rest start and collinearity at t_c. Moeckel-Montgomery-Venturelli (arXiv:1109.1089) list both as conjectures and Montgomery's 2026 preprint (arXiv:2603.18434) does not settle them; the only MO answer is not an answer."
+  },
+  "mo-478499": {
+   "date": "2026-12-02",
+   "pr": 122748,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/478499",
+    "https://arxiv.org/abs/2505.03976"
+   ],
+   "note": "Robinson's class function (0 on p-singular y, number of p-elements of C_G(y) otherwise) is stated faithfully, and 'is a character' as the character of a complex representation. The disproof is an explicit group of order 243*48 at p = 2 whose idempotent gets trace -18; Robinson's paper (arXiv:2505.03976, v4) still states it as a conjecture and lists no counterexample."
+  },
+  "mo-202861": {
+   "date": "2026-12-02",
+   "pr": 120169,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/202861",
+    "https://arxiv.org/abs/2005.02555"
+   ],
+   "note": "Pak's question is stated faithfully: for the unit rhombus with transcendental diagonal there is a 3-colouring of R^3 with no rainbow unit triangle and colours 1,1,2,3 on A,B,C,D. The proof is an explicit valuation colouring; Glazyrin-Pak, 'Domes over curves' (arXiv:2005.02555), still state it as Conjecture 5.12 and the 2020 update on MO says it remains open."
+  },
+  "mo-506537": {
+   "date": "2026-12-02",
+   "pr": 125828,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/506537"
+   ],
+   "note": "Buzzard's question is stated faithfully: for a second-countable locally compact Hausdorff commutative ring R, an R-linear automorphism of R^n scales additive Haar measure by the factor by which multiplication by its determinant scales Haar measure on R. Asked 31 Dec 2025, unanswered on MO; no published proof of the general ring case was found."
+  },
+  "mo-342194": {
+   "date": "2026-12-02",
+   "pr": 41028,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/342194",
+    "https://arxiv.org/abs/1101.2827"
+   ],
+   "note": "Palcoux's question is stated faithfully (finite admissible Go positions on Z^2, B_g/W_g with capture then suicide, l^2 operators): the commutant of the operators and their adjoints is the scalars, i.e. the representation is irreducible. Unanswered since 2019; Palcoux's 2011 'type III manufactory' (arXiv:1101.2827) concerns a different construction."
+  },
+  "mo-137602": {
+   "date": "2026-12-02",
+   "pr": 83803,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/137602",
+    "https://arxiv.org/abs/1510.05100"
+   ],
+   "note": "Muranov's problem is stated faithfully (closed compact A, B in a topological group, translates whose union and intersection fit in translates of A u B and A n B). The disproof is a compact subset pair in a product of finite symmetric groups with t1 = t2 = 1; Banakh (arXiv:1510.05100) gives only partial positive results (finite sets, discrete 3-generated subgroups) and lists it as open."
+  },
+  "mo-172684": {
+   "date": "2026-12-02",
+   "pr": 48361,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/172684",
+    "https://arxiv.org/abs/1403.6102"
+   ],
+   "note": "Conjecture 2 (Berta-Seshadreesan-Wilde, arXiv:1403.6102, Conjecture 34: I_alpha(A;B|C) non-decreasing in alpha) is stated with the paper's trace formula. The disproof is a rank-2 two-qubit-per-party state with I_5 < I_3 (all traces positive, AC/BC/C marginals invertible, so it persists under a small full-rank perturbation, as the paper's positive-definite setting requires). No counterexample in the literature was found."
+  },
+  "mo-448773": {
+   "date": "2026-12-02",
+   "pr": 103451,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/448773",
+    "https://math.stackexchange.com/questions/4472850",
+    "https://arxiv.org/abs/0912.2900"
+   ],
+   "note": "The question is stated faithfully: some positive-definite M and one torque T = f r^T - r f^T make the forced Euler equation {M,Omega'} + [Omega,{M,Omega}] = f(t)T, f >= 0 integrable, globally controllable on so(4) (integral form). Unanswered on MO and on math.SE (q 4472850, four bounties); only unreviewed AI answers on uq.stanford.edu, which disagree."
+  },
+  "mo-61361": {
+   "date": "2026-12-02",
+   "pr": 64609,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/61361"
+   ],
+   "note": "The question 'is every tree T in omega^<omega the orbit tree of a transitive subgroup of S_infinity?' is stated faithfully (nodes are infinite orbits of pointwise stabilizers, ordered by level and inclusion). The disproof shows the comb (an infinite branch with one leaf at each level) is not an orbit tree. Unanswered since 2011; no result found in Malicki's work or elsewhere."
+  },
+  "mo-77957": {
+   "date": "2026-12-02",
+   "pr": 42674,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/77957",
+    "https://arxiv.org/abs/0802.0331"
+   ],
+   "note": "Lowther's question is stated faithfully (and with uniform Lipschitz constants, which only strengthens the counterexample): f_x need not exist almost everywhere for the measure d_t g(t,x) dx. Unanswered since 2011; Lowther's related paper (arXiv:0802.0331) works under extra structure."
+  },
+  "mo-102935": {
+   "date": "2026-12-02",
+   "pr": 172986,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/102935",
+    "https://arxiv.org/abs/1505.04952"
+   ],
+   "note": "Kalai's weak Borsuk conjecture (also Conjecture 4.3 in arXiv:1505.04952: every polytope with m facets can be covered by m sets of smaller diameter) is stated faithfully. The disproof uses a centered metric polytope on 116 points, whose diameter is attained between cut vectors, with a Frankl-Wilson-type bound; no earlier counterexample was found."
+  },
+  "mo-114101": {
+   "date": "2026-12-02",
+   "pr": 27214,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/114101"
+   ],
+   "note": "Sra's question (is the generalized Cauchy matrix [1/e_k(1 - x^i o x^j)] PSD for all |x| < 1?) is stated faithfully; the disproof is an explicit 256 x 256 example with n = 8, k = 2, entries +-1/2 (kernel-checked negative quadratic form). The question suspected a positive answer; no counterexample was found in the literature (Ferrante, arXiv:2606.11100, treats a different Cauchy-like family)."
+  },
+  "mo-116134": {
+   "date": "2026-12-02",
+   "pr": 72489,
+   "routine": true,
+   "evidence": [
+    "https://mathoverflow.net/questions/116134",
+    "https://arxiv.org/abs/1601.04850"
+   ],
+   "note": "The proposed bound P[max on the arc <= n^-C l^(Cm) sum|xi_k| r^k] <= n^-m, for every iid law with no atom at 0 and one absolute C, is stated faithfully and refuted: a discrete law whose atoms are the coefficients of (1 - X/r)^k gives probability bounded below independently of n. Elementary; the asker invited a counterexample and none was posted."
+  },
+  "mo-35701": {
+   "date": "2026-12-02",
+   "pr": 36218,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/35701"
+   ],
+   "note": "The 'strongest' question is stated faithfully: if H is characteristic in G and H x H in G x G, must every H^n be characteristic in G^n? The disproof is an explicit Frobenius-group example. Unanswered on MO since 2010; an unreviewed AI answer on uq.stanford.edu claims the opposite and is contradicted by this kernel-checked example."
+  },
+  "mo-360993": {
+   "date": "2026-12-02",
+   "pr": 39997,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/360993"
+   ],
+   "note": "The question is stated faithfully: for every frequency, the Fourier transform of a^-2 exp(-|x|^a) is decreasing in a on (0,2) (the normalization of the transform does not matter since all frequencies are quantified). The asker had only a in (0,1]; the MO answer covers frequency 0 only, and no proof was found in the literature."
+  },
+  "mo-406658": {
+   "date": "2026-12-02",
+   "pr": 84854,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/406658"
+   ],
+   "note": "Blackadar's claim is stated faithfully: L^2 of a left Haar measure on any locally compact Hausdorff group has a Hilbert basis of (classes of) compactly supported continuous functions. The proof works through compact subgroups and second-countable quotients (Kakutani-Kodaira style). It is unanswered on MO and on the math.SE crosspost, and no proof was found in the literature."
+  },
+  "mo-499788": {
+   "date": "2026-12-02",
+   "pr": 10258,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/499788"
+   ],
+   "note": "The question is stated faithfully: for a tree with bipartition and biadjacency A, every off-diagonal entry of (AA^T)^{1/2} has absolute value < 1. Asked Sep 2025; the answers give only a formula and a counterexample to a generalization."
+  },
+  "mo-52825": {
+   "date": "2026-12-02",
+   "pr": 54358,
+   "routine": false,
+   "evidence": [
+    "https://mathoverflow.net/questions/52825",
+    "https://cdn.vanderbilt.edu/vu-cas/wp-content/uploads/sites/69/2025/11/14173647/On-the-dimension-growth-of-groups_Honolulu.pdf"
+   ],
+   "note": "Sapir's question is stated faithfully (some k >= 1 and a k-colouring of Z^k with l1 2-paths of bounded monochromatic length), and the proof gives an explicit 4-colouring of Z^4. Dranishnikov-Sapir only give k_{Z^n}(2) = n+1 for n < 4, which is why k >= 4 is needed; no construction for n >= 4 was found."
+  },
+  "arxiv-2007.02301": {
+   "date": "2026-12-02",
+   "pr": 128600,
+   "routine": false,
+   "evidence": [
+    "https://arxiv.org/abs/2007.02301"
+   ],
+   "note": "Conjecture 6.2 of the source (the Banks-Martin chain F(P_1) > F(P_2) > ... over F_q[x] for q >= 5, with weight 1/(deg f q^deg f) on monic f with k irreducible factors counted with multiplicity) is stated faithfully. The source shows it fails for q = 2,3,4 and leaves q >= 5 open; no later proof was found."
+  },
+  "arxiv-2212.03100": {
+   "date": "2026-12-02",
+   "pr": 62202,
+   "routine": false,
+   "evidence": [
+    "https://arxiv.org/abs/2212.03100",
+    "https://arxiv.org/abs/2504.15167"
+   ],
+   "note": "Conjecture 1.3 of Anastos-Fabian-Muyesser-Szabo is quoted exactly; the disproof is two copies of an 8-vertex cubic graph (two diamonds joined by two edges) with its 1-factorization and (a1,a2,a3) = (1,3,3), which I re-checked by brute force. Only the bipartite case was proved since (Boyadzhiyska-Christoph-Szabo, arXiv:2504.15167); no counterexample to the general conjecture was found."
+  },
+  "arxiv-2306.00243": {
+   "date": "2026-12-03",
+   "pr": 56086,
+   "routine": false,
+   "evidence": [
+    "https://arxiv.org/abs/2306.00243",
+    "https://arxiv.org/abs/2402.15621",
+    "https://arxiv.org/abs/2505.10501"
+   ],
+   "note": "Conjecture 1 of Cooper-Tauscheck (even-order case) is stated faithfully: a k-tuple's Steiner distance counts the tree edges whose two sides it meets, so (1/k) times the partial derivative of the Steiner k-form at v is the sum over edges of S^(k-1) minus (coordinate sum on v's side)^(k-1), and by Theorem 1.1 of the source the hyperdeterminant vanishes iff these have a nonzero common complex zero. The disproof is an explicit complex nullvector for the star with 350 leaves at k = 6 (re-checked numerically), so the hyperdeterminant is 0; by Cooper-Du (arXiv:2505.10501) it then vanishes for every tree on 351 vertices at k = 6. This refutes the even-order theorem of Cooper-Tauscheck, arXiv:2402.15621 (Spec. Matrices 2024), whose Proposition 2.2 infers x = y from x^(k-1) = y^(k-1) for odd k-1, which holds over the reals but not over the complex numbers. No erratum was found."
+  },
+  "arxiv-2601.19592": {
+   "date": "2026-12-02",
+   "pr": 57294,
+   "routine": false,
+   "evidence": [
+    "https://arxiv.org/abs/2601.19592",
+    "https://arxiv.org/abs/2601.22469"
+   ],
+   "note": "The open case of Question 1.2 (for arbitrary groups G, H: P_fin,1(G) = P_fin,1(H) iff G = H) is stated faithfully. Tringali-Yan (v2, Mar 2026) settle torsion groups and leave arbitrary groups open; Rago (arXiv:2601.22469) covers commutative cancellative monoids only."
   }
  },
  "flagged": {
@@ -41625,6 +41840,55 @@
     "https://www.erdosproblems.com/321"
    ],
    "reason": "Trivial answer (the Erdos 500 trap): OMA.answer N is an exact finite computation of R(N) (inclusion-exclusion over subsets of {1..N}, encoded as the leading digit in base 2^N + 1), i.e. a restatement of the definition, not an answer to 'what is R(N)?'. The intended answer is asymptotic, and erdosproblems.com already records R(N) of order (N/log N) prod log_i N."
+  },
+  "mo-32775": {
+   "date": "2026-12-02",
+   "pr": 89676,
+   "evidence": [
+    "https://mathoverflow.net/questions/32775"
+   ],
+   "reason": "Not the question: the statement is only the Rogers-Szego representation R_n(x,s) = (x + s + (q-1)xsD_q)^n 1, which the question itself proves in its edit. The question (are there other such q-analogue phenomena, is it isolated?) is not formalized."
+  },
+  "mo-110147": {
+   "date": "2026-12-02",
+   "pr": 80506,
+   "evidence": [
+    "https://mathoverflow.net/questions/110147"
+   ],
+   "reason": "Not the question: only the numerical identity sum 1/((4n-1)4n(4n+1)) = (3/4)log 2 - 1/2, which the question states as known; the question (is there a connection with the deltoid?) is not formalized, and it was answered on the page (May 2026)."
+  },
+  "mo-172723": {
+   "date": "2026-12-02",
+   "pr": 30041,
+   "evidence": [
+    "https://mathoverflow.net/questions/172723",
+    "https://arxiv.org/abs/1409.7447"
+   ],
+   "reason": "The literal reading is refuted trivially: a normalized Hadamard block of size b ~ C log n (identity elsewhere) has s(O) = n^(-O(1)), since s decays only exponentially in b as the question itself notes, while every diagonal product is b^(-b/2), superpolynomially small. So the disproof does not touch Aaronson's real question (Aaronson-Nguyen, arXiv:1409.7447, Question 1.2 and Example 2.2: closeness up to small blocks)."
+  },
+  "mo-224190": {
+   "date": "2026-12-02",
+   "pr": 62256,
+   "evidence": [
+    "https://mathoverflow.net/questions/224190"
+   ],
+   "reason": "Not an open problem: the question asks in what sense B_3 is the universal central extension of PSL_2(Z); the statement is one universal property chosen by the formalizer (lifts parametrized by a central c with a -> c^3 a, b -> c^2 b), proved by a short presentation argument."
+  },
+  "mo-361714": {
+   "date": "2026-12-02",
+   "pr": 127468,
+   "evidence": [
+    "https://mathoverflow.net/questions/361714"
+   ],
+   "reason": "Not the question (a request for literature on simplifications of Wiles' proof): the statement is Fermat's Last Theorem for exponents divisible by 3 or 4, i.e. the classical cases of Euler and Fermat, proved from Mathlib in ten lines."
+  },
+  "arxiv-2111.07791": {
+   "date": "2026-12-02",
+   "pr": 96496,
+   "evidence": [
+    "https://arxiv.org/abs/2111.07791"
+   ],
+   "reason": "Trivial: only Lemma 5 of the paper (a < max(e, 2x log x) when a/log a < x), an auxiliary calculus inequality proved in the paper, is stated; no open problem is formalized."
   }
  },
  "known": {
@@ -78662,6 +78926,93 @@
     "https://arxiv.org/abs/2607.15116"
    ],
    "reason": "The disproof of T_k = Theta(k^2) is faithful to the conjecture, but it was already refuted by Geneson, 'The order of long rainbow arithmetic progressions', arXiv:2607.15116 (2026), who shows the log factor is necessary (rainbow-free colourings for t <= c k^2 log k)."
+  },
+  "mo-259117": {
+   "date": "2026-12-02",
+   "pr": 172165,
+   "evidence": [
+    "https://mathoverflow.net/questions/259117"
+   ],
+   "reason": "Answered on the page before this proof: an answer of 6 Aug 2026 proves Frac Q[G] = Frac Q[H] iff G = H for torsion-free abelian groups, i.e. the negative answer that this disproof formalizes."
+  },
+  "mo-267191": {
+   "date": "2026-12-02",
+   "pr": 46350,
+   "evidence": [
+    "https://mathoverflow.net/questions/267191",
+    "https://arxiv.org/abs/1810.08971"
+   ],
+   "reason": "Faithful, but already proved: Pan, 'On simultaneous conjugation of permutations', arXiv:1810.08971 (J. Pure Appl. Algebra 226, 2022), answers Neftin's conjecture affirmatively: if [a,b] has at least n-4 fixed points, some z inverts both a and b."
+  },
+  "mo-248604": {
+   "date": "2026-12-02",
+   "pr": 51167,
+   "evidence": [
+    "https://mathoverflow.net/questions/248604",
+    "https://github.com/TheSil/mse_1905063",
+    "https://math.stackexchange.com/questions/1905063"
+   ],
+   "reason": "Integrality of A276175 was proved before this proof: math.SE user Sil posted a complete Lean 4 proof in July 2026 (GitHub TheSil/mse_1905063), linked from MO, as the statement's own notes say."
+  },
+  "mo-452140": {
+   "date": "2026-12-02",
+   "pr": 99071,
+   "evidence": [
+    "https://mathoverflow.net/questions/452140",
+    "https://doi.org/10.5281/zenodo.22655705"
+   ],
+   "reason": "Answered on the page before this proof: an answer of 8 Sep 2026 gives the Annulus Theorem (preprint doi:10.5281/zenodo.22655705), a continuous open map from the annulus onto the disk fixing the outer circle and collapsing the inner one; the statement cites it."
+  },
+  "mo-127176": {
+   "date": "2026-12-02",
+   "pr": 59497,
+   "evidence": [
+    "https://mathoverflow.net/questions/127176"
+   ],
+   "reason": "A reference request: the asker states he has already proved this interval refinement of Hall's theorem and asks whether it is known; the statement is that refinement."
+  },
+  "mo-344216": {
+   "date": "2026-12-02",
+   "pr": 41858,
+   "evidence": [
+    "https://mathoverflow.net/questions/344216"
+   ],
+   "reason": "The asker states the inequality is true and has a (stochastic-control) proof; the question asks for a different proof. The statement is the inequality itself, so the proof is a new argument for a known result."
+  },
+  "arxiv-1911.12015": {
+   "date": "2026-12-02",
+   "pr": 171770,
+   "evidence": [
+    "https://arxiv.org/abs/1911.12015",
+    "https://arxiv.org/abs/2608.07818"
+   ],
+   "reason": "Boundedness of the Poljak-Rodl function (the failure of the weak Hedetniemi conjecture) was already proved by Raanes, 'Counterexamples to the weak Hedetniemi Conjecture', arXiv:2608.07818 (Aug 2026): chi(G), chi(H) > n with chi(G x H) = 4."
+  },
+  "arxiv-2109.11006": {
+   "date": "2026-12-02",
+   "pr": 172986,
+   "evidence": [
+    "https://arxiv.org/abs/2109.11006"
+   ],
+   "reason": "The statement (the least constant in the angular Erdos-Turan inequality is sqrt 2) is the main theorem of the source paper itself ('we give the optimal constant, i.e. prove the sharp Erdos-Turan inequality'); the 'open' sentence was harvested from its description of earlier work."
+  },
+  "arxiv-1812.08420": {
+   "date": "2026-12-02",
+   "pr": 45379,
+   "evidence": [
+    "https://arxiv.org/abs/1812.08420",
+    "https://doi.org/10.2298/PIM2429021R"
+   ],
+   "reason": "Faithful, but the same counterexample is published: Radosavljevic, Stanic, Zivkovic, 'Primitive diameter 2-critical graphs', Publ. Inst. Math. 115(129) (2024) 21-32, Fig. 1, a non-bipartite D2C graph of order 12 and size 32 > floor(11^2/4)+1 = 31."
+  },
+  "arxiv-2302.00031": {
+   "date": "2026-12-02",
+   "pr": 170262,
+   "evidence": [
+    "https://arxiv.org/abs/2302.00031",
+    "https://arxiv.org/abs/2410.02545"
+   ],
+   "reason": "The bunkbed conjecture was disproved by Gladkov, Pak and Zimin, 'The bunkbed conjecture is false', arXiv:2410.02545 (Oct 2024), building on Hollom's hypergraph counterexample."
   }
  },
  "reviewed": "2026-11-28"
