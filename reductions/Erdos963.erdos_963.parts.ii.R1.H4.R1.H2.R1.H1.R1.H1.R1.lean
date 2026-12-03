@@ -34,6 +34,13 @@ def H3 : Prop :=
     (∀ E ⊆ W, E.card = 8 →
       (∀ T ⊆ E, ∀ U ⊆ E, Disjoint T U → T.card = U.card → T.sum id = U.sum id → T = U) →
       ∀ c : ℤ, 4 * |c| ≤ ∑ x ∈ E, |x - c|) →
+    (∀ a d : ℤ, ¬ (∀ w ∈ W, ∃ i : ℤ, 0 ≤ i ∧ i ≤ 72 ∧ w = a + d * i)) →
+    ∃ D ⊆ W, D.card = 8 ∧ AddDissociated (D : Set ℤ)
+
+/-- A 65-element subset of an arbitrary 73-term integer arithmetic progression. -/
+def H4 : Prop :=
+  ∀ (W : Finset ℤ) (a d : ℤ), W.card = 65 → (∀ w ∈ W, w % 4 = 1) →
+    (∀ w ∈ W, ∃ i : ℤ, 0 ≤ i ∧ i ≤ 72 ∧ w = a + d * i) →
     ∃ D ⊆ W, D.card = 8 ∧ AddDissociated (D : Set ℤ)
 
 /-- The absolute-deviation criterion for affine dissociation, here for signed
@@ -70,8 +77,8 @@ lemma collision_budget {E : Finset ℤ} (hr : ∀ x ∈ E, x % 4 = 1)
       rw [← sum_union hd.symm]
       exact sum_le_sum_of_subset_of_nonneg (union_subset hU hT) (fun _ _ _ => abs_nonneg _)
 
-theorem main : H1 → H2 → H3 → OMA.R_Erdos963_erdos_963_parts_ii_R1_H4_R1_H2_R1_H1_R1.H1 := by
-  intro hcon hsparse hmixed W hW hnone
+theorem main : H1 → H2 → H3 → H4 → OMA.R_Erdos963_erdos_963_parts_ii_R1_H4_R1_H2_R1_H1_R1.H1 := by
+  intro hcon hsparse hmixed hprogression W hW hnone
   by_contra hbig
   obtain ⟨X, hXW, hcard⟩ := exists_subset_card_eq (show 65 ≤ W.card by omega)
   have hres : ∀ x ∈ X, x % 4 = 1 := fun x hx => hW x (hXW hx)
@@ -101,7 +108,10 @@ theorem main : H1 → H2 → H3 → OMA.R_Erdos963_erdos_963_parts_ii_R1_H4_R1_H
     obtain ⟨D, hDS, hDc, hDd⟩ := hsparse S hSc (fun x hx => hres x (hSX hx)) hsmall
     exact hno D (hDS.trans hSX) hDc hDd) (by
     intro E hEX hEc haff c
-    exact collision_budget (fun x hx => hres x (hEX hx)) (hno E hEX hEc) haff c)
+    exact collision_budget (fun x hx => hres x (hEX hx)) (hno E hEX hEc) haff c) (by
+    intro a d hfit
+    obtain ⟨D, hDX, hDc, hd⟩ := hprogression X a d hcard hres hfit
+    exact hno D hDX hDc hd)
   exact hno D hDX hDc hDd
 
 end OMA.R_Erdos963_erdos_963_parts_ii_R1_H4_R1_H2_R1_H1_R1_H1_R1
